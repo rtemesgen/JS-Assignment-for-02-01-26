@@ -8,7 +8,7 @@ function calculateProcurementCost(tonnageInKg, pricePerKg) {
     tonnageInKg <= 0 ||
     pricePerKg <= 0
   ) {
-    return "invalid input";
+    return "Invalid Input";
   }
   return tonnageInKg * pricePerKg;
 }
@@ -24,19 +24,19 @@ const validateBuyerName = (buyerName) => {
 console.log(validateBuyerName("r")); 
 
 //user role authorization function
-function checkUserAuthrization(role) {  
+function checkUserAuthorization(role) {  
     switch (role) {
         case 'Manager':
-            return "Procurement and Sales";
+            return "procurement_and_sales";
         case 'Sales Agent':
-            return "Sales Only";
+            return "sales_only";
         case 'Director':
-            return "View Aggregations";
+            return "view_aggregations";
         default:
-            return "Unauthorized";
+            return "unauthorized";
     }  
 }
-console.log(checkUserAuthrization('Manager'))
+console.log(checkUserAuthorization('Manager'))
 
 //Part B: Object Creation and Manipulation
 function createSalesRecord(produceName, tonnage, buyerName, amountPaid) {

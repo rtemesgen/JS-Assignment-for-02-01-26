@@ -5,13 +5,13 @@ Part A: Variable Declaration and Type Checking*/
 const companyName = "Karibu Groceries LTD";
 
 //we are using let because this variables below might change in future
-let minimunTonnage = 1000;
+let minimumTonnage = 1000;
 let isOperational = true;
 let managerName = "";
 let closedBranches = null;
 console.log(
      typeof companyName,
-     typeof minimunTonnage,
+     typeof minimumTonnage,
      typeof isOperational,
      typeof managerName, 
      typeof closedBranches);
@@ -42,10 +42,10 @@ let cost = Number(costInUgx)
 if (userRole === 'Sales Agent') {
     console.log('Error: Sales Agents cannot record produce entries.')
 }
-else if (procurementTonnage <= 1000) {
+else if (procurementTonnage < 1000) {
     console.log('Error: Tonnage must be more than 1000kg')  
 }
-else if(cost<= 10000){
+else if(cost< 10000){
     console.log('Error: Cost must be at least 5 digits.')
 }else {
     console.log('All checks passed')
